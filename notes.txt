@@ -1,0 +1,12 @@
+Wichtige (noch nicht umgesetzte) Fixes für später
+Hinzufügen? Wenn du “probability calibration” als Ziel nennst, solltest du in der Evaluation auch Kalibrierung messen (z. B. Brier Score + Calibration Curve) und bei möglicher Klassenimbalance zusätzlich AUPRC neben AUROC berichten.
+Patient-level grouped splits explizit machen: Im Modeling-Abschnitt 1 Satz ergänzen, dass Splits patient-level gruppiert sind (wichtig bei mehreren Scans/Patient, verhindert Leakage).
+Nested CV kurz präzisieren: 1 Satz, dass inner loop = Hyperparameter-Tuning, outer loop = unbiased Performance-Schätzung (und ggf. als Grouped CV).
+„ROI completeness“ operationalisieren: Kurz benennen, welche ROIs “required/core” sind (z. B. myocardium, chambers, septum, SVC reference) oder wie du Completeness definierst.
+„recover after failure“ definieren: z. B. Checkpointing/resumable stages oder idempotente reruns, damit es messbar und prüfbar ist.
+„dependency structures“ konkretisieren: Im EDA-Teil kurz nennen, welche unerwünschten Abhängigkeiten du prüfst (scanner/site/study-year, reconstruction, injected dose protocol, etc.), sofern Metadaten verfügbar sind.
+Labeldefinition einmal klar verorten: Ein Satz, dass die Definition/Quelle des Labels “cardiac involvement” (z. B. klinisches Read/Report/Consensus) dokumentiert wird, sobald das Kohortenprotokoll feststeht.
+Neue zusätzliche Vorschläge (über die alten Fixes hinaus)
+Reproducibility kurz konkret machen: 1 Satz zu versionierten Artefakten (config + git commit hash) und deterministischen Runs (Seeds/Hashing).
+Imbalance-Handling erwähnen (falls relevant): z. B. class weighting / threshold selection über validation; sonst wirkt AUROC-only schnell “zu generisch”.
+Terminologie konsistent: „active uptake“ einmal in Anführungszeichen setzen (“active”) und definieren, falls du später eine Schwelle formalisierst.

@@ -1,0 +1,10 @@
+Volume myocardium	Volume LV	Volume RV	Volume LA	Volume RA	Volume aorta ascendens	Volume aortic arch	Volume heart	Volume septum	
+
+SUVmean myocardium	SUVmean LV	SUVmean RV	SUVmean LA	SUVmean RA	SUVmean aorta ascendens	SUVmean aortic arch	SUVmean heart	SUVmean septum	
+SUVmax myocardium	SUVmax LV	SUVmax RV	SUVmax LA	SUVmax RA	SUVmax aorta ascendens	SUVmax aortic arch	SUVmax heart	SUVmax septum	
+
+Metabolic volume (SVC) myocardium	Metabolic volume (SVC) LV	Metabolic volume (SVC) RV	Metabolic volume (SVC) LA	Metabolic volume (SVC) RA	Metabolic volume (SVC) aorta ascendens	Metabolic volume (SVC) aortic arch	Metabolic volume (SVC) heart	Metabolic volume (SVC) septum	
+Metabolic volume (heart) myocardium	Metabolic volume (heart) LV	Metabolic volume (heart) RV	Metabolic volume (heart) LA	Metabolic volume (heart) RA	Metabolic volume (heart) aorta ascendens	Metabolic volume (heart) aortic arch	Metabolic volume (heart) heart	Metabolic volume (heart) septum	
+
+Metabolic activity (SVC) myocardium	Metabolic activity (SVC) LV	Metabolic activity (SVC) RV	Metabolic activity (SVC) LA	Metabolic activity (SVC) RA	Metabolic activity (SVC) aorta ascendens	Metabolic activity (SVC) aortic arch	Metabolic activity (SVC) heart	Metabolic activity (SVC) septum	
+Metabolic activity (heart) myocardium	Metabolic activity (heart) LV	Metabolic activity (heart) RV	Metabolic activity (heart) LA	Metabolic activity (heart) RA	Metabolic activity (heart) aorta ascendens	Metabolic activity (heart) aortic arch	Metabolic activity (heart) heart	Metabolic activity (heart) septum

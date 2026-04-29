@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+*.nii
+*.nii.gz
+*.dcm
+/output/
+/Output/
+
+# Pipeline output artifacts (when --out points inside this repo)
+/run_*/
+**/run_*/
+batch_diagnosis_*.txt
+preprocess_trace.txt
+ts_subprocess.log
+ts_run_dir_marker.txt
+pipeline_trace.txt
